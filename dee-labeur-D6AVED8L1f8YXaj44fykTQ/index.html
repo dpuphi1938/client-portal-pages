@@ -354,16 +354,39 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
     </div>
     <div class="eyebrow">Client Portal</div>
     <h1>Dee Labeur, Peter De Vleeschauwer</h1>
-    <div class="photo-wrap"><img class="hero" src="photo/cover.jpg" alt="6115 Green Glade Dr, Whitestown, IN 46075 listing photo"><div class="ribbon">Pending</div></div>
+    <div class="photo-wrap"><img class="hero" src="photo/cover.jpg" alt="6115 Green Glade Dr, Whitestown, IN 46075 listing photo"><div class="ribbon">Sold</div></div>
     <div class="sub">6115 Green Glade Dr, Whitestown, IN 46075</div>
     <div class="sqft-line">1,516 sq ft (finished) &mdash; source: MLS listing</div>
 
     
 
-    
+    <div class="countdown" id="closing-countdown" data-closing="2026-12-01">
+      <div class="cd-num" id="cd-num">&nbsp;</div>
+      <div class="cd-label" id="cd-label">&nbsp;</div>
+      <div class="cd-date" id="cd-date">Closing scheduled 12/01/2026</div>
+    </div>
+    <script>
+    (function(){
+      var el = document.getElementById('closing-countdown');
+      var closingDate = new Date(el.getAttribute('data-closing') + 'T00:00:00');
+      var today = new Date(); today.setHours(0,0,0,0);
+      var diff = Math.round((closingDate - today) / 86400000);
+      var num = document.getElementById('cd-num'), lbl = document.getElementById('cd-label'), dt = document.getElementById('cd-date');
+      var dateStr = closingDate.toLocaleDateString('en-US', {month:'2-digit', day:'2-digit', year:'numeric'});
+      if (diff > 1) { num.textContent = diff; lbl.textContent = 'Days to Closing'; }
+      else if (diff === 1) { num.textContent = '1'; lbl.textContent = 'Day to Closing'; }
+      else if (diff === 0) { num.textContent = String.fromCodePoint(127881); lbl.textContent = 'Closing Today!'; }
+      else {
+        el.classList.add('closed');
+        num.textContent = String.fromCodePoint(9989);
+        lbl.textContent = 'Closed';
+        dt.textContent = 'Closed ' + dateStr;
+      }
+    })();
+    </script>
 
-    <div class="summary">Under contract (cash) at $295,000. The seller has completed the electrical and attic remediation, and HVAC has been confirmed working. A final plumbing repair is being completed on December 1, with the roof repair scheduled for December 3 (already paid for by the seller). Your buyer-side closing documents have been signed and received by Near North Title. Closing is being held until all repairs are confirmed complete -- we will update this page with the official closing date once that is finalized.</div>
-    <div class="stats-row"><div class="stat"><div class="v">Pending</div><div class="l">Status</div></div><div class="stat"><div class="v">$315,000</div><div class="l">Price</div></div><div class="stat"><div class="v">38</div><div class="l">Days on Market</div></div></div>
+    <div class="summary">Closed! Your cash purchase of 6115 Green Glade Dr at $295,000 officially closed and funded on December 1, 2026 through Near North Title, after a short hold for a final seller repair. The seller&#x27;s roof repair (already paid for by the seller) is still scheduled for December 3. Congratulations on your new home!</div>
+    <div class="stats-row"><div class="stat"><div class="v">Sold</div><div class="l">Status</div></div><div class="stat"><div class="v">$295,000</div><div class="l">Price</div></div><div class="stat"><div class="v">38</div><div class="l">Days on Market</div></div></div>
 
     
 
@@ -371,11 +394,11 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <h2>Timeline</h2>
     <div class="progress-wrap">
-      <div class="progress-label"><span>10 of 11 steps complete</span><span>91%</span></div>
-      <div class="progress-track"><div class="progress-fill" style="width:91%"></div></div>
+      <div class="progress-label"><span>11 of 11 steps complete</span><span>100%</span></div>
+      <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
     </div>
     <a class="cal-subscribe" href="webcal://dpuphi1938.github.io/client-portal-pages/dee-labeur-D6AVED8L1f8YXaj44fykTQ/calendar.ics">&#128197; Subscribe to this timeline in your calendar &rarr;</a>
-    <ul class="timeline"><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Counter Offer Accepted</div><div class="tdate">10/23/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Final Counter (Counter 3) Signed</div><div class="tdate">10/24/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Under Contract</div><div class="tdate">10/26/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Seller&#x27;s Disclosure Received</div><div class="tdate">10/27/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">HOA Document Deadline</div><div class="tdate">10/27/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Buyer Inspection Response Submitted</div><div class="tdate">11/01/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Inspection Response Deadline</div><div class="tdate">11/08/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Seller&#x27;s Inspection Reply Deadline</div><div class="tdate">11/09/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Buyer&#x27;s Reply to Seller&#x27;s Inspection Response</div><div class="tdate">11/13/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Inspection Fully Resolved (HVAC Confirmed Working)</div><div class="tdate">11/20/2026</div></div></li><li class="tstep"><div class="tdot"></div><div><div class="tlabel">Closing</div><div class="tdate">Date TBD</div></div></li></ul>
+    <ul class="timeline"><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Counter Offer Accepted</div><div class="tdate">10/23/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Final Counter (Counter 3) Signed</div><div class="tdate">10/24/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Under Contract</div><div class="tdate">10/26/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Seller&#x27;s Disclosure Received</div><div class="tdate">10/27/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">HOA Document Deadline</div><div class="tdate">10/27/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Buyer Inspection Response Submitted</div><div class="tdate">11/01/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Inspection Response Deadline</div><div class="tdate">11/08/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Seller&#x27;s Inspection Reply Deadline</div><div class="tdate">11/09/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Buyer&#x27;s Reply to Seller&#x27;s Inspection Response</div><div class="tdate">11/13/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Inspection Fully Resolved (HVAC Confirmed Working)</div><div class="tdate">11/20/2026</div></div></li><li class="tstep done"><div class="tdot">&#10003;</div><div><div class="tlabel">Closing</div><div class="tdate">12/01/2026</div></div></li></ul>
 
     
 
@@ -406,7 +429,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <div class="footnote">
       Scott White &middot; @properties<br>
-      Last updated 2026-12-01. This page is private to you &mdash; please don't share the link.
+      Last updated 2026-12-02. This page is private to you &mdash; please don't share the link.
     </div>
   </div>
 <script>
