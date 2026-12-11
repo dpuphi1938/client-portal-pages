@@ -7,12 +7,35 @@ X-WR-CALNAME:6054 Cascades Dr\, Whitestown\, IN Transaction Timeline
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:james-calhoon-1YO4G-3D9ApVWw4rOmlPmA-closing@portal.boughtwithscott.com
-DTSTAMP:20261211T121707Z
+DTSTAMP:20261211T164637Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Closing — 6054 Cascades Dr\, Whitestown\, IN
 DESCRIPTION:Upcoming — https://dpuphi1938.github.io/client-portal-pages/ja
  mes-calhoon-1YO4G-3D9ApVWw4rOmlPmA/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:james-calhoon-1YO4G-3D9ApVWw4rOmlPmA-purchase-agreement-signed@portal.
+ boughtwithscott.com
+DTSTAMP:20261211T164637Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Purchase Agreement Signed — 6054 Cascades Dr\, Whitestown\, IN
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/james-
+ calhoon-1YO4G-3D9ApVWw4rOmlPmA/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:james-calhoon-1YO4G-3D9ApVWw4rOmlPmA-earnest-money-collected-3-000@por
+ tal.boughtwithscott.com
+DTSTAMP:20261211T164637Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Earnest Money Collected ($3\,000) — 6054 Cascades Dr\, Whitestown\
+ , IN
+DESCRIPTION:Done — https://dpuphi1938.github.io/client-portal-pages/james-
+ calhoon-1YO4G-3D9ApVWw4rOmlPmA/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

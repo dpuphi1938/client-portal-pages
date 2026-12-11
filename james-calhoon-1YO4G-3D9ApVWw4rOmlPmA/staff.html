@@ -364,15 +364,15 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
       <input type="password" id="staff-passcode" placeholder="Enter passcode (saved on this device)">
     </div>
 
-    <div class="staff-section"><h3>Today&rsquo;s Optional Review Items</h3><div class="staff-optional-hint">From the daily monitor &mdash; judgment calls, not auto-applied like Recommended items. Review each, then click Apply.</div><ul class="staff-list staff-optional-list"><li class="staff-optional-row"><div class="staff-optional-reason">the contract date on the signed PA. DR Horton&#x27;s e-sign record shows it completed 12/08, if you&#x27;d rather use that date.</div><button class="staff-btn staff-optional-btn" id="opt-0-btn" data-kind="milestone_set" data-fields="{&quot;label&quot;: &quot;Under Contract&quot;, &quot;date&quot;: &quot;11/20/2026&quot;, &quot;done&quot;: true}">Apply</button><div class="add-form-msg" id="opt-0-msg" hidden></div></li><li class="staff-optional-row"><div class="staff-optional-reason">named in the PA&#x27;s HOA addendum.</div><button class="staff-btn staff-optional-btn" id="opt-1-btn" data-kind="contact_set" data-fields="{&quot;role&quot;: &quot;HOA Management&quot;, &quot;name&quot;: &quot;Tried and True Association Management&quot;, &quot;company&quot;: &quot;Trailside at Whitestown Homeowners Association&quot;, &quot;phone&quot;: &quot;317-444-3100&quot;, &quot;email&quot;: null, &quot;website&quot;: null}">Apply</button><div class="add-form-msg" id="opt-1-msg" hidden></div></li><li class="staff-optional-row"><div class="staff-optional-reason">from DR Horton&#x27;s 12/08 email.</div><button class="staff-btn staff-optional-btn" id="opt-2-btn" data-kind="contact_set" data-fields="{&quot;role&quot;: &quot;Builder Sales Agent&quot;, &quot;name&quot;: &quot;Blake Stowers&quot;, &quot;company&quot;: &quot;D.R. Horton&quot;, &quot;phone&quot;: null, &quot;email&quot;: &quot;gbstowers@drhorton.com&quot;, &quot;website&quot;: null}">Apply</button><div class="add-form-msg" id="opt-2-msg" hidden></div></li><li class="staff-optional-row"><div class="staff-optional-reason">she sent the 12/08 email.</div><button class="staff-btn staff-optional-btn" id="opt-3-btn" data-kind="contact_set" data-fields="{&quot;role&quot;: &quot;Builder Closing Coordinator&quot;, &quot;name&quot;: &quot;Natalie Melvin&quot;, &quot;company&quot;: &quot;D.R. Horton&quot;, &quot;phone&quot;: &quot;317-430-9412&quot;, &quot;email&quot;: &quot;IndianapolisClosing@drhorton.com&quot;, &quot;website&quot;: null}">Apply</button><div class="add-form-msg" id="opt-3-msg" hidden></div></li><li class="staff-optional-row"><div class="staff-optional-reason">from the same email.</div><button class="staff-btn staff-optional-btn" id="opt-4-btn" data-kind="contact_set" data-fields="{&quot;role&quot;: &quot;Builder Superintendent&quot;, &quot;name&quot;: &quot;Alex Pribie&quot;, &quot;company&quot;: &quot;D.R. Horton&quot;, &quot;phone&quot;: null, &quot;email&quot;: &quot;hapribie@drhorton.com&quot;, &quot;website&quot;: null}">Apply</button><div class="add-form-msg" id="opt-4-msg" hidden></div></li></ul></div>
+    
 
     
     
 
     <div class="staff-section">
       <h3>Status Summary</h3>
-      <div class="staff-current">New Build through DR Horton at Trailside. Townhome</div>
-      <textarea id="status-summary-input">New Build through DR Horton at Trailside. Townhome</textarea>
+      <div class="staff-current">New construction purchase through D.R. Horton at Trailside Townhomes -- Lot #559, the Brahms model, 6054 Cascades Drive. Purchase price $320,000. Earnest money of $3,000 has been collected in full. Closing is targeted for January 29, 2027.</div>
+      <textarea id="status-summary-input">New construction purchase through D.R. Horton at Trailside Townhomes -- Lot #559, the Brahms model, 6054 Cascades Drive. Purchase price $320,000. Earnest money of $3,000 has been collected in full. Closing is targeted for January 29, 2027.</textarea>
       <button class="staff-btn" id="status-summary-btn" onclick="submitStaff('status_summary_set', {text: document.getElementById('status-summary-input').value}, document.getElementById('status-summary-msg'), document.getElementById('status-summary-btn'))">Save</button>
       <div class="add-form-msg" id="status-summary-msg" hidden></div>
     </div>
@@ -387,7 +387,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <div class="staff-section" id="milestones">
       <h3>Milestones</h3>
-      <ul class="staff-list"><li><input type="checkbox" class="staff-milestone-toggle" id="ms-0"  data-label="Closing" data-date="01/29/2027"><span class="staff-item-label">Closing</span><span class="staff-item-meta">01/29/2027</span></li></ul>
+      <ul class="staff-list"><li><input type="checkbox" class="staff-milestone-toggle" id="ms-0" checked data-label="Earnest Money Collected ($3,000)" data-date="11/19/2026"><span class="staff-item-label">Earnest Money Collected ($3,000)</span><span class="staff-item-meta">11/19/2026</span></li><li><input type="checkbox" class="staff-milestone-toggle" id="ms-1" checked data-label="Purchase Agreement Signed" data-date="11/20/2026"><span class="staff-item-label">Purchase Agreement Signed</span><span class="staff-item-meta">11/20/2026</span></li><li><input type="checkbox" class="staff-milestone-toggle" id="ms-2"  data-label="Closing" data-date="01/29/2027"><span class="staff-item-label">Closing</span><span class="staff-item-meta">01/29/2027</span></li></ul>
       <div class="staff-row">
         <label>Label<input type="text" id="ms-new-label" placeholder="e.g. Inspection Response Due"></label>
         <label>Date<input type="text" id="ms-new-date" placeholder="MM/DD/YYYY"></label>
@@ -437,7 +437,7 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
 
     <div class="staff-section">
       <h3>Documents</h3>
-      <ul class="staff-list"><li>(none yet)</li></ul>
+      <ul class="staff-list"><li><span class="staff-item-label">Purchase Agreement</span><span class="staff-item-meta">file</span></li></ul>
       <div class="staff-row">
         <label>Label<input type="text" id="dl-label" placeholder="e.g. Purchase Agreement (Signed)"></label>
         <label>DocuSign / External URL<input type="text" id="dl-url"></label>
