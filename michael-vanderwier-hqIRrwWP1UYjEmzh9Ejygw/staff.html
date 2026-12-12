@@ -364,15 +364,15 @@ h2::after{content:"";flex:1;height:1px;background:var(--cloud);margin-left:2px}
       <input type="password" id="staff-passcode" placeholder="Enter passcode (saved on this device)">
     </div>
 
-    
+    <div class="staff-section"><h3>Today&rsquo;s Optional Review Items</h3><div class="staff-optional-hint">From the daily monitor &mdash; judgment calls, not auto-applied like Recommended items. Review each, then click Apply.</div><ul class="staff-list staff-optional-list"><li class="staff-optional-row"><div class="staff-optional-reason">the Earnnest receipt shows it was paid 12/08. The page still shows 12/05.</div><button class="staff-btn staff-optional-btn" id="opt-0-btn" data-kind="milestone_set" data-fields="{&quot;label&quot;: &quot;Earnest Money Submitted ($2,800)&quot;, &quot;date&quot;: &quot;12/08/2026&quot;, &quot;done&quot;: true}">Apply</button><div class="add-form-msg" id="opt-0-msg" hidden></div></li></ul></div>
 
     
     
 
     <div class="staff-section">
       <h3>Status Summary</h3>
-      <div class="staff-current">Under contract! Birdie Investment Group&#x27;s counteroffer was accepted December 6, 2026 for $282,500 cash, as-is. Their contingent sale at 525 Sycamore Street, Westfield closed today, December 11, 2026, and they&#x27;ve confirmed they&#x27;re moving forward after the as-is inspection. Closing on 10764 Pimlico is scheduled on or before December 21, 2026, with Foundation Title handling the closing -- title commitment now on file.</div>
-      <textarea id="status-summary-input">Under contract! Birdie Investment Group&#x27;s counteroffer was accepted December 6, 2026 for $282,500 cash, as-is. Their contingent sale at 525 Sycamore Street, Westfield closed today, December 11, 2026, and they&#x27;ve confirmed they&#x27;re moving forward after the as-is inspection. Closing on 10764 Pimlico is scheduled on or before December 21, 2026, with Foundation Title handling the closing -- title commitment now on file.</textarea>
+      <div class="staff-current">Under contract with Birdie Investment Group. Earnest money of $2,800 has been received. On December 11, 2026, the buyer signed an inspection response accepting the home in its current condition, so no repairs are being requested. Closing is scheduled for December 21, 2026.</div>
+      <textarea id="status-summary-input">Under contract with Birdie Investment Group. Earnest money of $2,800 has been received. On December 11, 2026, the buyer signed an inspection response accepting the home in its current condition, so no repairs are being requested. Closing is scheduled for December 21, 2026.</textarea>
       <button class="staff-btn" id="status-summary-btn" onclick="submitStaff('status_summary_set', {text: document.getElementById('status-summary-input').value}, document.getElementById('status-summary-msg'), document.getElementById('status-summary-btn'))">Save</button>
       <div class="add-form-msg" id="status-summary-msg" hidden></div>
     </div>
